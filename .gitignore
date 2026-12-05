@@ -1,0 +1,12 @@
+# Raw & large processed datasets (reproducible via Python script)
+data/raw/
+data/processed/fact_order_items_valid.csv
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
